@@ -1,0 +1,71 @@
+{
+  "dataset_name": "King County House Sales (USA, 2014-2015)",
+  "trained_at_utc": "2026-12-20T17:33:16.965821+00:00",
+  "audit": {
+    "initial_rows": 21613,
+    "initial_cols": 21,
+    "missing_cells_before": 0,
+    "exact_duplicates_removed": 0,
+    "resold_property_duplicate_ids": 177,
+    "invalid_records_removed": 18,
+    "final_rows": 21595,
+    "iqr_price_lower_bound": 0.0,
+    "iqr_price_upper_bound": 1129500.0,
+    "iqr_price_outliers_count": 1145,
+    "unique_zipcodes": 70,
+    "price_min": 78000.0,
+    "price_median": 450000.0,
+    "price_mean": 540199.2339893493,
+    "price_max": 7700000.0
+  },
+  "metrics": {
+    "train_rows": 17276,
+    "test_rows": 4319,
+    "r2_score": 0.7832552294052814,
+    "mae": 100781.9283165767,
+    "mse": 28452602153.126286,
+    "rmse": 168678.99143973528
+  },
+  "numeric_coefficients": [
+    {
+      "Feature": "sqft_living",
+      "Coefficient": 181377.51088267151,
+      "Abs_Impact": 181377.51088267151
+    },
+    {
+      "Feature": "grade",
+      "Coefficient": 87322.54079141215,
+      "Abs_Impact": 87322.54079141215
+    },
+    {
+      "Feature": "waterfront",
+      "Coefficient": 68375.68274801693,
+      "Abs_Impact": 68375.68274801693
+    },
+    {
+      "Feature": "property_age",
+      "Coefficient": 34605.73279095601,
+      "Abs_Impact": 34605.73279095601
+    },
+    {
+      "Feature": "bedrooms",
+      "Coefficient": -31358.967414852978,
+      "Abs_Impact": 31358.967414852978
+    },
+    {
+      "Feature": "bathrooms",
+      "Coefficient": 16574.898898580825,
+      "Abs_Impact": 16574.898898580825
+    },
+    {
+      "Feature": "condition",
+      "Coefficient": 12498.604146795522,
+      "Abs_Impact": 12498.604146795522
+    },
+    {
+      "Feature": "floors",
+      "Coefficient": -9520.866498194475,
+      "Abs_Impact": 9520.866498194475
+    }
+  ]
+}
